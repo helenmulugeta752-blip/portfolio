@@ -1,8 +1,72 @@
-body {
-    background-color: #f4f6f9;
-    font-family: Arial, sans-serif;
+
+
+
+/* Color Palette
+   Dark Chocolate: #211813
+   Brown: #493126
+   Caramel: #956B50
+   Sand: #D6B99B
+   Cream: #F7F0E7
+*/
+
+/* Font Size */
+
+html {
+    font-size: 16px;
 }
 
+/* Body */
+
+body {
+    background-color: #F7F0E7;
+    color: #211813;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Headings */
+
 h1 {
-    color: orange;
+    color: #211813;
+    font-size: 2.5rem;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(33, 24, 19, 0.2);
+}
+
+h2 {
+    color: rgb(73, 49, 38);
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+h3 {
+    color: hsl(20, 43%, 22%);
+    font-size: 1.2rem;
+}
+
+/* Links */
+
+a {
+    color: #956B50;
+    text-decoration: none;
+}
+
+/* Other Text */
+
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+code, pre {
+    font-family: 'Courier New', monospace;
+}
+
+mark {
+    background-color: rgba(150, 107, 80, 0.25);
+    color: #211813;
 }
