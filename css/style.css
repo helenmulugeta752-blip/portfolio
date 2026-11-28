@@ -1,51 +1,68 @@
 
-html {
-    font-size: 16px;
-}
+
+/* Palette
+   Primary  #6f4e37   (coffee brown)
+   Dark     #3e2723   (espresso, text)
+   Muted    #8d6e63   (soft brown, secondary text)
+   Accent   hsl(36, 70%, 55%)   (caramel)
+   Light    #f7f0e8   (cream, page background)
+   Tint     #efe3d3   (latte, tinted sections)
+*/
 
 * {
-    box-sizing: border-box;
+    box-sizing: border-box;   
+}
+
+
+html {
+    font-size: 16px;  
 }
 
 body {
-    background-color: #F7F0E7;
-    color: #211813;
+    background-color: #f7f0e8;
+    color: #3e2723;                 
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    margin: 20px;
+    margin: 0;                
 }
 
-h1 {
-    color: #211813;
-    font-size: 2.5rem;
-    text-align: center;
-    font-weight: 700;
-    text-shadow: 2px 2px 5px rgba(33, 24, 19, 0.2);
-}
-
-h2 {
-    color: rgb(73, 49, 38);
-    font-size: 1.8rem;
-    text-transform: uppercase;
-    letter-spacing: 2px;
+h1, h2, h3 {
+    line-height: 1.2;
     font-weight: 600;
 }
 
+h1 {
+    color: #6f4e37;                 
+    font-size: 2.5rem;              
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    color: rgb(111, 78, 55);        
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
 h3 {
-    color: hsl(20, 43%, 22%);
+    color: hsl(25, 34%, 33%);       
     font-size: 1.2rem;
 }
 
+mark {
+    background-color: rgba(217, 164, 65, 0.35);   
+}
+
 a {
-    color: #956B50;
-    text-decoration: none;
-    display: inline-block;
-    padding: 5px;
+    color: #6f4e37;
+    text-decoration: none;   
 }
 
 blockquote {
-    font-size: 1.2em;
+    font-size: 1.2em;     
     font-style: italic;
 }
 
@@ -53,117 +70,318 @@ code, pre {
     font-family: 'Courier New', monospace;
 }
 
-mark {
-    background-color: rgba(150, 107, 80, 0.25);
-    color: #211813;
-}
 
 .tagline {
-    color: #956B50;
-    font-size: 1.2rem;
     text-align: center;
-    font-style: italic;
+    font-size: 1.2rem;
+    color: #8d6e63;
+    letter-spacing: 1px;
 }
 
-.menu a {
-    color: #493126;
-    font-weight: 600;
-}
-
-.project-card {
-    background-color: #FFFFFF;
-    border: 1px solid #D6B99B;
-    padding: 20px;
-    margin: 20px 0;
-}
-
-button {
-    background-color: #493126;
-    color: #F7F0E7;
+.btn {
+    background-color: #6f4e37;
+    color: white;
+    font-family: inherit;     
+    font-size: 1rem;
     border: none;
-    padding: 10px 20px;
-    margin: 5px;
-}
-
-#contact {
-    color: #211813;
-    padding: 20px;
-    margin: 20px 0;
-    border: 1px solid #D6B99B;
-}
-
-a[href^="mailto:"] {
-    color: #956B50;
-}
-
-a[href^="tel:"] {
-    color: #956B50;
-}
-
-a[href$=".pdf"] {
-    font-weight: 600;
-}
-
-a[href*="github"] {
-    color: #493126;
-}
-
-a:hover {
-    color: #211813;
-    text-decoration: underline;
-}
-
-a:focus {
-    outline: 2px solid #956B50;
-}
-
-button:hover {
-    background-color: #956B50;
     cursor: pointer;
 }
 
-input:focus,
-textarea:focus,
-select:focus {
-    outline: 2px solid #956B50;
+.btn-secondary {
+    background-color: #8d6e63;
 }
+
+.card {
+    background-color: white;
+}
+
+
+#contact {
+    background-image: linear-gradient(rgba(247, 240, 232, 0.88), rgba(247, 240, 232, 0.88)),
+                      url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.card > p {
+    color: #8d6e63;
+}
+
+
+h2 + p {
+    font-size: 1.1rem;
+}
+
+
+legend ~ label {
+    font-weight: 600;
+}
+
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #6f4e37;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+a[href^="https"]::after {
+    content: " ↗";            
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+
+h2::before {
+    content: "// ";
+    color: hsl(36, 70%, 55%);  
+}
+
+h2 + p::first-line {
+    font-weight: 600;
+}
+
+
+a:link    { color: #6f4e37; }     
+a:visited { color: #8a5a44; }    
+a:hover   { color: hsl(30, 80%, 40%); text-decoration: underline; }
+a:active  { color: #a33b20; }     
+
+.btn:hover {
+    background-color: #54382a;   
+}
+
+.btn-secondary:hover {
+    background-color: #75564b;
+}
+
+ol li:first-child {
+    font-weight: 600;
+}
+
 
 tbody tr:nth-child(even) {
-    background-color: #F7F0E7;
+    background-color: #f3e9dc;
 }
 
-tbody tr:nth-child(odd) {
-    background-color: #FFFFFF;
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
 }
 
-h2::after {
-    content: "";
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+#logo,
+header img {
     display: block;
-    width: 60px;
-    height: 3px;
-    background-color: #956B50;
-    margin-top: 8px;
+    margin: 0 auto 1rem;
 }
 
-.project-card h2::before {
-    content: "✦ ";
-    color: #956B50;
-}
-
-a[href$=".pdf"]::after {
-    content: " ↓";
-    color: #956B50;
-}
-
-img, video, iframe {
-    max-width: 100%;
-}
-
-section {
-    margin: 20px 0;
-    padding: 15px;
+header img {
+    border: 4px solid white;
+    border-radius: 50%;  
 }
 
 nav a {
-    margin: 5px;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #6f4e37;
+}
+
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
+}
+
+summary.btn {
+    display: inline-block;   
+}
+
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid hsl(36, 70%, 55%);
+}
+
+.card {
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #dccbb5;
+}
+
+.card img,
+video {
+    display: block;
+    max-width: 100%;   
+    height: auto;    
+}
+
+iframe {
+    display: block;
+    max-width: 100%;   
+    border: 0;
+}
+
+.btn {
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
+}
+
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #dccbb5;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    padding: 0.4rem;
+}
+
+table {
+    border-collapse: collapse;   
+    margin: 1rem 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #cdb89d;
+    padding: 0.5rem 0.75rem;
+}
+
+caption {
+    font-weight: 600;
+    padding: 0.5rem;
+}
+
+
+ul ul {
+    list-style-type: square;
+}
+
+
+header {
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(135deg, #6f4e37, #3e2723);
+    color: white;
+}
+
+header h1 {
+    color: white;                       
+}
+
+header h2 {
+    color: hsl(36, 70%, 75%);
+}
+
+header p {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);  
+}
+
+header a:link,
+header a:visited {
+    color: hsl(36, 80%, 75%);           
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;                       
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header a:hover {
+    color: white;
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: hsl(36, 70%, 55%);
+    color: #3e2723;
+}
+
+header .btn:hover {
+    background-color: hsl(36, 70%, 65%);
+}
+
+
+aside {
+    background-image: radial-gradient(circle at top left, #f5e1bf, white 70%);
+}
+
+footer {
+    background-color: #3e2723;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+dialog::backdrop {
+    background-color: rgba(62, 39, 35, 0.6);   /* brown-tinted dimming */
+}
+
+
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }

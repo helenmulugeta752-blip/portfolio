@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,23 +11,11 @@
     <link rel="icon" href="images/favicon.png">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-    <style>
-        table, th, td {
-            border: 1px solid black;
-        }
-
-        table {
-            border-collapse: collapse;
-        }
-    </style>
 </head>
 
 <body>
 
     <header>
-
-        <header>
     <canvas id="logo" width="120" height="120">
         Helen Mulugeta logo
     </canvas>
@@ -42,7 +29,7 @@
         <p class="tagline">Software Engineering student and aspiring full-stack developer.</p>
 
         <details>
-    <summary>Hire Me</summary>
+    <summary class="btn">Hire Me</summary>
 
     <h2>Available for Opportunities</h2>
 
@@ -57,12 +44,12 @@
     </p>
 </details>
 
-        <nav class="menu">
-            <a href="#about">About</a> |
-            <a href="#skills">Skills</a> |
-            <a href="#projects">Projects</a> |
-            <a href="#education">Education</a> |
-            <a href="#contact">Contact</a> |
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
             <a href="projects.html">More Projects</a>
         </nav>
     </header>
@@ -202,7 +189,7 @@ I enjoy learning new technologies and building websites.
         <section id="projects">
             <h2>My Projects</h2>
 
-            <article class="project-card">
+            <article class="card">
                 <h3>Apple Website</h3>
                 <img src="images/apple-project.png"
                      alt="Screenshot of my Apple website project"
@@ -210,7 +197,7 @@ I enjoy learning new technologies and building websites.
                 <p>An Apple-inspired website made using HTML, CSS and JavaScript.</p>
             </article>
 
-            <article class="project-card">
+            <article class="card">
                 <h3>Puppy Page</h3>
                 <img src="images/puppy-project.png"
                      alt="Screenshot of my Puppy Page project"
@@ -218,7 +205,7 @@ I enjoy learning new technologies and building websites.
                 <p>A puppy-themed webpage made using HTML and CSS.</p>
             </article>
 
-            <article  class="project-card">
+            <article class="card">
                 <h3>C++ Program</h3>
                 <pre><code>
 #include &lt;iostream&gt;
@@ -444,7 +431,6 @@ int main() {
     src="https://www.google.com/maps?q=Addis+Ababa+Science+and+Technology+University&output=embed"
     width="600"
     height="450"
-    style="border:0;"
     allowfullscreen
     loading="lazy">
 </iframe>
@@ -542,8 +528,8 @@ int main() {
 
                 </fieldset>
 
-                <button type="submit">Send Message</button>
-                <button type="reset">Clear</button>
+                <button type="submit" class="btn">Send Message</button>
+                <button type="reset" class="btn btn-secondary">Clear</button>
 
             </form>
 
