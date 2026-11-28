@@ -1,21 +1,9 @@
 
 
 
-/* Color Palette
-   Dark Chocolate: #211813
-   Brown: #493126
-   Caramel: #956B50
-   Sand: #D6B99B
-   Cream: #F7F0E7
-*/
-
-/* Font Size */
-
 html {
     font-size: 16px;
 }
-
-/* Body */
 
 body {
     background-color: #F7F0E7;
@@ -24,8 +12,6 @@ body {
     font-size: 1rem;
     line-height: 1.6;
 }
-
-/* Headings */
 
 h1 {
     color: #211813;
@@ -48,14 +34,10 @@ h3 {
     font-size: 1.2rem;
 }
 
-/* Links */
-
 a {
     color: #956B50;
     text-decoration: none;
 }
-
-/* Other Text */
 
 blockquote {
     font-size: 1.2em;
@@ -68,5 +50,40 @@ code, pre {
 
 mark {
     background-color: rgba(150, 107, 80, 0.25);
+    color: #211813;
+}
+
+
+
+.tagline {
+    color: #956B50;
+    font-size: 1.2rem;
+    text-align: center;
+    font-style: italic;
+}
+
+
+.menu a {
+    color: #493126;
+    font-weight: 600;
+}
+
+
+.project-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D6B99B;
+    padding: 20px;
+}
+
+
+button {
+    background-color: #493126;
+    color: #F7F0E7;
+    border: none;
+    padding: 10px 20px;
+}
+
+
+#contact {
     color: #211813;
 }

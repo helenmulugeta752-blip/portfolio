@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,7 +24,7 @@
             I have worked on while learning programming.
         </p>
 
-        <nav>
+        <nav class="menu">
             <a href="index.html">Home</a> |
             <a href="#apple">Apple Website</a> |
             <a href="#puppy">Puppy Page</a> |
@@ -34,44 +35,44 @@
     <main>
 
         <section id="project-summary">
-    <h2>Project Summary</h2>
+            <h2>Project Summary</h2>
 
-    <table border="1">
-        <thead>
-            <tr>
-                <th>Project Name</th>
-                <th>Technology</th>
-                <th>Description</th>
-                <th>Status</th>
-            </tr>
-        </thead>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Project Name</th>
+                        <th>Technology</th>
+                        <th>Description</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
 
-        <tbody>
-            <tr>
-                <td>puppy project</td>
-                <td>HTML,CSS</td>
-                <td>A simple website about puppys.</td>
-                <td>Completed</td>
-            </tr>
+                <tbody>
+                    <tr>
+                        <td>Puppy Project</td>
+                        <td>HTML, CSS</td>
+                        <td>A simple website about puppies.</td>
+                        <td>Completed</td>
+                    </tr>
 
-            <tr>
-                <td>Apple Clone</td>
-                <td>HTML, CSS, JavaScript</td>
-                <td>A website inspired by Apple's official website.</td>
-                <td>In Progress</td>
-            </tr>
+                    <tr>
+                        <td>Apple Clone</td>
+                        <td>HTML, CSS, JavaScript</td>
+                        <td>A website inspired by Apple's official website.</td>
+                        <td>In Progress</td>
+                    </tr>
 
-            <tr>
-                <td>C++ program</td>
-                <td>C++</td>
-                <td>My first c++ program.</td>
-                <td>completed</td>
-            </tr>
-        </tbody>
-    </table>
-</section>
+                    <tr>
+                        <td>C++ Program</td>
+                        <td>C++</td>
+                        <td>My first C++ program.</td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-        <article id="apple">
+        <article id="apple" class="project-card">
             <h2>1. Apple Website Project</h2>
 
             <img src="images/apple-project.png"
@@ -90,7 +91,6 @@
 
             <p>Technologies used: HTML, CSS and JavaScript.</p>
 
-            <!-- Lab 12: Collapsible Project Details -->
             <details>
                 <summary>How I built it</summary>
 
@@ -103,7 +103,6 @@
                 </ol>
             </details>
 
-            <!-- Lab 11: Project Demonstration Video -->
             <h3>Watch My Project Demo</h3>
 
             <video controls width="640" poster="images/project-demo-poster.jpg">
@@ -124,7 +123,7 @@
 
         </article>
 
-        <article id="puppy">
+        <article id="puppy" class="project-card">
             <h2>2. Puppy Page Project</h2>
 
             <img src="images/puppy-project.png"
@@ -151,7 +150,7 @@
             </details>
         </article>
 
-        <article id="cpp">
+        <article id="cpp" class="project-card">
             <h2>3. My First C++ Program</h2>
 
             <p>
