@@ -3,12 +3,17 @@ html {
     font-size: 16px;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background-color: #F7F0E7;
     color: #211813;
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
+    margin: 20px;
 }
 
 h1 {
@@ -35,6 +40,8 @@ h3 {
 a {
     color: #956B50;
     text-decoration: none;
+    display: inline-block;
+    padding: 5px;
 }
 
 blockquote {
@@ -67,6 +74,7 @@ mark {
     background-color: #FFFFFF;
     border: 1px solid #D6B99B;
     padding: 20px;
+    margin: 20px 0;
 }
 
 button {
@@ -74,10 +82,14 @@ button {
     color: #F7F0E7;
     border: none;
     padding: 10px 20px;
+    margin: 5px;
 }
 
 #contact {
     color: #211813;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #D6B99B;
 }
 
 a[href^="mailto:"] {
@@ -141,4 +153,17 @@ h2::after {
 a[href$=".pdf"]::after {
     content: " ↓";
     color: #956B50;
+}
+
+img, video, iframe {
+    max-width: 100%;
+}
+
+section {
+    margin: 20px 0;
+    padding: 15px;
+}
+
+nav a {
+    margin: 5px;
 }
