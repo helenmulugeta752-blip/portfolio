@@ -1,6 +1,4 @@
 
-
-
 html {
     font-size: 16px;
 }
@@ -53,8 +51,6 @@ mark {
     color: #211813;
 }
 
-
-
 .tagline {
     color: #956B50;
     font-size: 1.2rem;
@@ -62,19 +58,16 @@ mark {
     font-style: italic;
 }
 
-
 .menu a {
     color: #493126;
     font-weight: 600;
 }
-
 
 .project-card {
     background-color: #FFFFFF;
     border: 1px solid #D6B99B;
     padding: 20px;
 }
-
 
 button {
     background-color: #493126;
@@ -83,7 +76,69 @@ button {
     padding: 10px 20px;
 }
 
-
 #contact {
     color: #211813;
+}
+
+a[href^="mailto:"] {
+    color: #956B50;
+}
+
+a[href^="tel:"] {
+    color: #956B50;
+}
+
+a[href$=".pdf"] {
+    font-weight: 600;
+}
+
+a[href*="github"] {
+    color: #493126;
+}
+
+a:hover {
+    color: #211813;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid #956B50;
+}
+
+button:hover {
+    background-color: #956B50;
+    cursor: pointer;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 2px solid #956B50;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F7F0E7;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #956B50;
+    margin-top: 8px;
+}
+
+.project-card h2::before {
+    content: "✦ ";
+    color: #956B50;
+}
+
+a[href$=".pdf"]::after {
+    content: " ↓";
+    color: #956B50;
 }
