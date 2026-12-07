@@ -15,7 +15,7 @@
 
 <body>
 
-    <header>
+    <header id="top">
     <canvas id="logo" width="120" height="120">
         Helen Mulugeta logo
     </canvas>
@@ -44,7 +44,9 @@
     </p>
 </details>
 
-        <nav>
+    </header>
+
+    <nav>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#projects">Projects</a>
@@ -52,7 +54,6 @@
             <a href="#contact">Contact</a>
             <a href="projects.html">More Projects</a>
         </nav>
-    </header>
 
     <main>
 
@@ -190,7 +191,7 @@ I enjoy learning new technologies and building websites.
             <h2>My Projects</h2>
 
             <article class="card">
-                <h3>Apple Website</h3>
+                <h3>Apple Website <span class="badge">New</span></h3>
                 <img src="images/apple-project.png"
                      alt="Screenshot of my Apple website project"
                      width="300">
@@ -564,5 +565,6 @@ ctx.textAlign = "center";
 ctx.textBaseline = "middle";
 ctx.fillText("HM", 60, 62);
 </script>
+    <a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
