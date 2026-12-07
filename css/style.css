@@ -9,13 +9,14 @@
    Tint     #efe3d3   (latte, tinted sections)
 */
 
+
 * {
-    box-sizing: border-box;   
+    box-sizing: border-box;  
 }
 
 
 html {
-    font-size: 16px;  
+    font-size: 16px;   
 }
 
 body {
@@ -24,8 +25,9 @@ body {
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
-    margin: 0;                
+    margin: 0;               
 }
+
 
 h1, h2, h3 {
     line-height: 1.2;
@@ -48,12 +50,13 @@ h2 {
 }
 
 h3 {
-    color: hsl(25, 34%, 33%);       
+    color: hsl(25, 34%, 33%);      
     font-size: 1.2rem;
 }
 
+
 mark {
-    background-color: rgba(217, 164, 65, 0.35);   
+    background-color: rgba(217, 164, 65, 0.35);  
 }
 
 a {
@@ -62,7 +65,7 @@ a {
 }
 
 blockquote {
-    font-size: 1.2em;     
+    font-size: 1.2em;        
     font-style: italic;
 }
 
@@ -81,7 +84,7 @@ code, pre {
 .btn {
     background-color: #6f4e37;
     color: white;
-    font-family: inherit;     
+    font-family: inherit;      
     font-size: 1rem;
     border: none;
     cursor: pointer;
@@ -98,7 +101,7 @@ code, pre {
 
 #contact {
     background-image: linear-gradient(rgba(247, 240, 232, 0.88), rgba(247, 240, 232, 0.88)),
-                      url("../images/contact-bg.jpg");
+    url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -111,6 +114,7 @@ nav a {
     font-size: 0.9rem;
 }
 
+
 .card > p {
     color: #8d6e63;
 }
@@ -120,11 +124,9 @@ h2 + p {
     font-size: 1.1rem;
 }
 
-
 legend ~ label {
     font-weight: 600;
 }
-
 
 input[type="text"],
 input[type="email"],
@@ -149,7 +151,7 @@ abbr[title] {
 
 
 a[href^="https"]::after {
-    content: " ↗";            
+    content: " ↗";         
 }
 
 a[href^="mailto"]::before {
@@ -166,7 +168,7 @@ a[download]::before {
 
 h2::before {
     content: "// ";
-    color: hsl(36, 70%, 55%);  
+    color: hsl(36, 70%, 55%);   
 }
 
 h2 + p::first-line {
@@ -174,18 +176,18 @@ h2 + p::first-line {
 }
 
 
-a:link    { color: #6f4e37; }     
-a:visited { color: #8a5a44; }    
+a:link    { color: #6f4e37; }    
+a:visited { color: #8a5a44; }     
 a:hover   { color: hsl(30, 80%, 40%); text-decoration: underline; }
-a:active  { color: #a33b20; }     
-
+a:active  { color: #a33b20; }    
 .btn:hover {
-    background-color: #54382a;   
+    background-color: #54382a;    
 }
 
 .btn-secondary:hover {
     background-color: #75564b;
 }
+
 
 ol li:first-child {
     font-weight: 600;
@@ -195,7 +197,6 @@ ol li:first-child {
 tbody tr:nth-child(even) {
     background-color: #f3e9dc;
 }
-
 
 main {
     max-width: 900px;
@@ -241,6 +242,7 @@ summary.btn {
     display: inline-block;   
 }
 
+
 section,
 aside {
     margin: 2rem 0;
@@ -261,7 +263,7 @@ aside {
 video {
     display: block;
     max-width: 100%;   
-    height: auto;    
+    height: auto;      
 }
 
 iframe {
@@ -290,8 +292,9 @@ textarea {
     padding: 0.4rem;
 }
 
+
 table {
-    border-collapse: collapse;   
+    border-collapse: collapse;  
     margin: 1rem 0;
     background-color: white;
 }
@@ -307,7 +310,6 @@ caption {
     padding: 0.5rem;
 }
 
-
 ul ul {
     list-style-type: square;
 }
@@ -320,7 +322,7 @@ header {
 }
 
 header h1 {
-    color: white;                       
+    color: white;                     
 }
 
 header h2 {
@@ -342,7 +344,7 @@ header a:visited {
 
 header nav a:link,
 header nav a:visited {
-    color: white;                       
+    color: white;                      
     border-color: rgba(255, 255, 255, 0.6);
 }
 
@@ -374,9 +376,7 @@ footer {
 }
 
 dialog::backdrop {
-    background-color: rgba(62, 39, 35, 0.6);   /* brown-tinted dimming */
-}
-
+    background-color: rgba(62, 39, 35, 0.6);   }
 
 .card img {
     opacity: 0.85;
@@ -384,4 +384,25 @@ dialog::backdrop {
 
 .card:hover img {
     opacity: 1;
+}
+
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;  }
+
+.card h3,
+.card details {
+    clear: both;              }
+
+.card {
+    overflow: auto;            
+}
+
+pre {
+    background-color: #2b1b17;
+    color: #f1e6d8;
+    padding: 1rem;
+    overflow: auto;
 }
