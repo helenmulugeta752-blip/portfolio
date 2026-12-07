@@ -506,3 +506,21 @@ footer p {
     background-color: white;
     border: 1px solid #dccbb5;
 }
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-grid .card {
+    margin: 0;
+    min-width: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
+}
