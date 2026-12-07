@@ -1,3 +1,24 @@
+:root {
+    --primary: #6f4e37;
+    --primary-dark: #3e2723;
+    --primary-hover: #54382a;
+    --brand: #6f4e37;
+    --accent: hsl(36, 70%, 55%);
+    --dark: #3e2723;
+    --text: #3e2723;
+    --muted: #8d6e63;
+    --bg: #f7f0e8;
+    --surface: white;
+    --border: #dccbb5;
+    --stripe: #f3e9dc;
+    --visited: #8a5a44;
+    --link-hover: hsl(30, 80%, 40%);
+    --btn-text: white;
+    --overlay: rgba(247, 240, 232, 0.88);
+    --glow: #f5e1bf;
+    --space: 1rem;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -7,8 +28,8 @@ html {
 }
 
 body {
-    background-color: #f7f0e8;
-    color: #3e2723;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -21,7 +42,7 @@ h1, h2, h3 {
 }
 
 h1 {
-    color: #6f4e37;
+    color: var(--primary);
     font-size: 2.5rem;
     text-align: center;
     font-weight: 700;
@@ -29,14 +50,14 @@ h1 {
 }
 
 h2 {
-    color: rgb(111, 78, 55);
+    color: var(--primary);
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
 
 h3 {
-    color: hsl(25, 34%, 33%);
+    color: var(--primary);
     font-size: 1.2rem;
 }
 
@@ -45,7 +66,7 @@ mark {
 }
 
 a {
-    color: #6f4e37;
+    color: var(--primary);
     text-decoration: none;
 }
 
@@ -61,13 +82,13 @@ code, pre {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #8d6e63;
+    color: var(--muted);
     letter-spacing: 1px;
 }
 
 .btn {
-    background-color: #6f4e37;
-    color: white;
+    background-color: var(--primary);
+    color: var(--btn-text);
     font-family: inherit;
     font-size: 1rem;
     border: none;
@@ -76,14 +97,15 @@ code, pre {
 
 .btn-secondary {
     background-color: #8d6e63;
+    color: white;
 }
 
 .card {
-    background-color: white;
+    background-color: var(--surface);
 }
 
 #contact {
-    background-image: linear-gradient(rgba(247, 240, 232, 0.88), rgba(247, 240, 232, 0.88)),
+    background-image: linear-gradient(var(--overlay), var(--overlay)),
                       url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -97,7 +119,7 @@ nav a {
 }
 
 .card > p {
-    color: #8d6e63;
+    color: var(--muted);
 }
 
 h2 + p {
@@ -114,9 +136,11 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #6f4e37;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
+    background-color: var(--surface);
+    color: var(--text);
 }
 
 abbr[title] {
@@ -147,32 +171,20 @@ a[download]::before {
 
 h2::before {
     content: "// ";
-    color: hsl(36, 70%, 55%);
+    color: var(--accent);
 }
 
 h2 + p::first-line {
     font-weight: 600;
 }
 
-a:link {
-    color: #6f4e37;
-}
-
-a:visited {
-    color: #8a5a44;
-}
-
-a:hover {
-    color: hsl(30, 80%, 40%);
-    text-decoration: underline;
-}
-
-a:active {
-    color: #a33b20;
-}
+a:link    { color: var(--primary); }
+a:visited { color: var(--visited); }
+a:hover   { color: var(--link-hover); text-decoration: underline; }
+a:active  { color: #a33b20; }
 
 .btn:hover {
-    background-color: #54382a;
+    background-color: var(--primary-hover);
 }
 
 .btn-secondary:hover {
@@ -184,13 +196,13 @@ ol li:first-child {
 }
 
 tbody tr:nth-child(even) {
-    background-color: #f3e9dc;
+    background-color: var(--stripe);
 }
 
 main {
     max-width: 900px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 var(--space);
 }
 
 header {
@@ -219,7 +231,7 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #6f4e37;
+    border: 2px solid var(--primary);
 }
 
 label[for^="lvl"] {
@@ -238,13 +250,13 @@ aside {
 }
 
 aside {
-    border-left: 6px solid hsl(36, 70%, 55%);
+    border-left: 6px solid var(--accent);
 }
 
 .card {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #dccbb5;
+    border: 1px solid var(--border);
 }
 
 .card img,
@@ -268,7 +280,7 @@ iframe {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #dccbb5;
+    border: 2px solid var(--border);
 }
 
 input[type="text"],
@@ -283,12 +295,12 @@ textarea {
 table {
     border-collapse: collapse;
     margin: 1rem 0;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 th,
 td {
-    border: 1px solid #cdb89d;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -303,7 +315,7 @@ ul ul {
 
 header {
     background-image: url("../images/pattern.png"),
-                      linear-gradient(135deg, #6f4e37, #3e2723);
+                      linear-gradient(135deg, var(--brand), var(--primary-dark));
     color: white;
 }
 
@@ -344,8 +356,8 @@ nav a:hover {
 }
 
 header .btn {
-    background-color: hsl(36, 70%, 55%);
-    color: #3e2723;
+    background-color: var(--accent);
+    color: var(--dark);
 }
 
 header .btn:hover {
@@ -353,11 +365,11 @@ header .btn:hover {
 }
 
 aside {
-    background-image: radial-gradient(circle at top left, #f5e1bf, white 70%);
+    background-image: radial-gradient(circle at top left, var(--glow), var(--surface) 70%);
 }
 
 footer {
-    background-color: #3e2723;
+    background-color: var(--dark);
     color: rgba(255, 255, 255, 0.8);
 }
 
@@ -399,7 +411,7 @@ body > nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: #3e2723;
+    background-color: var(--primary-dark);
     text-align: center;
     padding: 0.5rem;
 }
@@ -409,8 +421,8 @@ a.back-to-top {
     bottom: 1.5rem;
     right: 1.5rem;
     z-index: 100;
-    background-color: hsl(36, 70%, 55%);
-    color: #3e2723;
+    background-color: var(--accent);
+    color: var(--dark);
     padding: 0.5rem 1rem;
     font-weight: 600;
 }
@@ -423,8 +435,8 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: hsl(36, 70%, 55%);
-    color: #3e2723;
+    background-color: var(--accent);
+    color: var(--dark);
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
     border-radius: 1rem;
@@ -443,8 +455,8 @@ a.back-to-top {
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #dccbb5;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     text-align: center;
 }
 
@@ -503,8 +515,8 @@ footer p {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #dccbb5;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
 .project-grid {
